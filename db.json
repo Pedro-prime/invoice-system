@@ -1,0 +1,25 @@
+{
+  "invoices": [
+    {
+      "id": "ac04",
+      "customerName": "John cena",
+      "amount": 450000,
+      "status": "paid",
+      "date": "2025-11-01"
+    },
+    {
+      "id": "2bdb",
+      "customerName": "Chelsea",
+      "amount": 56000,
+      "status": "overdue",
+      "date": "2025-11-01"
+    },
+    {
+      "customerName": "GTA 6",
+      "amount": 78000,
+      "status": "paid",
+      "date": "2025-11-08",
+      "id": "ecsg_Ej"
+    }
+  ]
+}
