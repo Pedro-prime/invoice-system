@@ -1,9 +1,9 @@
-import { useState, useMemo } from "react";
+import { useState, useMemo, useEffect } from "react";
 import type { Invoice } from "../types/invoice";
 import type { Dispatch, SetStateAction } from "react";
 import InvoiceList from "../components/InvoiceList";
 import UpdateInvoice from "../components/UpdateInvoice";
-import { deleteInvoice } from "../api/invoiceApi";
+import { deleteInvoice, getInvoices } from "../api/invoiceApi";
 import { generateInvoicesPDF } from "../utils/pdfGenerator";
 
 interface Props {
@@ -19,6 +19,24 @@ export default function InvoiceListPage({ invoices, setInvoices }: Props) {
   const [fromDate, setFromDate] = useState("");
   const [toDate, setToDate] = useState("");
 
+  // Pagination state
+  const [currentPage, setCurrentPage] = useState(1);
+  const invoicesPerPage = 5;
+
+  // Load invoices from JSON Server
+  useEffect(() => {
+    const loadInvoices = async () => {
+      try {
+        const data = await getInvoices();
+        setInvoices(data);
+      } catch (err) {
+        console.error(err);
+        alert("Failed to load invoices.");
+      }
+    };
+    loadInvoices();
+  }, [setInvoices]);
+
   const handleDelete = async (id: number) => {
     if (!window.confirm("Are you sure you want to delete this invoice?")) return;
     try {
@@ -33,10 +51,11 @@ export default function InvoiceListPage({ invoices, setInvoices }: Props) {
   const handleEdit = (invoice: Invoice) => setEditingInvoice(invoice);
 
   const handleUpdate = (updated: Invoice) => {
-    setInvoices(prev => prev.map(inv => inv.id === updated.id ? updated : inv));
+    setInvoices(prev => prev.map(inv => (inv.id === updated.id ? updated : inv)));
     setEditingInvoice(null);
   };
 
+  // Filtered invoices based on search, status, and date
   const filteredInvoices = useMemo(() => {
     return invoices.filter(inv => {
       const matchesSearch =
@@ -49,13 +68,23 @@ export default function InvoiceListPage({ invoices, setInvoices }: Props) {
       const from = fromDate ? new Date(fromDate) : null;
       const to = toDate ? new Date(toDate) : null;
 
-      const matchesDate =
-        (!from || invoiceDate >= from) &&
-        (!to || invoiceDate <= to);
+      const matchesDate = (!from || invoiceDate >= from) && (!to || invoiceDate <= to);
 
       return matchesSearch && matchesStatus && matchesDate;
     });
   }, [invoices, searchTerm, statusFilter, fromDate, toDate]);
+
+  // Pagination calculations
+  const totalPages = Math.ceil(filteredInvoices.length / invoicesPerPage);
+  const paginatedInvoices = useMemo(() => {
+    const start = (currentPage - 1) * invoicesPerPage;
+    return filteredInvoices.slice(start, start + invoicesPerPage);
+  }, [filteredInvoices, currentPage]);
+
+  const goToPage = (page: number) => {
+    if (page < 1 || page > totalPages) return;
+    setCurrentPage(page);
+  };
 
   return (
     <div className="container mt-4">
@@ -118,10 +147,36 @@ export default function InvoiceListPage({ invoices, setInvoices }: Props) {
       )}
 
       <InvoiceList
-        invoices={filteredInvoices}
+        invoices={paginatedInvoices}
         onEdit={handleEdit}
         onDelete={handleDelete}
       />
+
+      {/* Pagination Controls */}
+      <nav>
+        <ul className="pagination justify-content-center mt-3">
+          <li className={`page-item ${currentPage === 1 ? "disabled" : ""}`}>
+            <button className="page-link" onClick={() => goToPage(currentPage - 1)}>
+              Previous
+            </button>
+          </li>
+          {Array.from({ length: totalPages }, (_, i) => (
+            <li
+              key={i + 1}
+              className={`page-item ${currentPage === i + 1 ? "active" : ""}`}
+            >
+              <button className="page-link" onClick={() => goToPage(i + 1)}>
+                {i + 1}
+              </button>
+            </li>
+          ))}
+          <li className={`page-item ${currentPage === totalPages ? "disabled" : ""}`}>
+            <button className="page-link" onClick={() => goToPage(currentPage + 1)}>
+              Next
+            </button>
+          </li>
+        </ul>
+      </nav>
     </div>
   );
 }

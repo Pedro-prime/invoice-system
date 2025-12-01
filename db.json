@@ -8,11 +8,11 @@
       "date": "2025-11-01"
     },
     {
-      "id": "2bdb",
-      "customerName": "Chelsea",
-      "amount": 56000,
-      "status": "overdue",
-      "date": "2025-11-01"
+      "customerName": "vbb",
+      "amount": 0,
+      "status": "pending",
+      "date": "2025-11-01",
+      "id": "2bdb"
     },
     {
       "customerName": "GTA 6",
@@ -20,6 +20,233 @@
       "status": "paid",
       "date": "2025-11-08",
       "id": "ecsg_Ej"
+    },
+    {
+      "customerName": "hvbvbbv",
+      "amount": 4545,
+      "status": "overdue",
+      "date": "2025-11-26",
+      "id": "iI5uXpb"
+    },
+    {
+      "customerName": "eeee",
+      "amount": 45000,
+      "status": "pending",
+      "date": "2025-11-01",
+      "id": "T_nGoF4"
+    },
+    {
+      "customerName": "tthht",
+      "amount": 550000,
+      "status": "overdue",
+      "date": "2025-11-15",
+      "id": "0mDtx4r"
+    },
+     {
+      "id": "ac04",
+      "customerName": "John cena",
+      "amount": 450000,
+      "status": "paid",
+      "date": "2025-11-01"
+    },
+    {
+      "customerName": "vbb",
+      "amount": 0,
+      "status": "pending",
+      "date": "2025-11-01",
+      "id": "2bdb"
+    },
+    {
+      "customerName": "GTA 6",
+      "amount": 78000,
+      "status": "paid",
+      "date": "2025-11-08",
+      "id": "ecsg_Ej"
+    },
+    {
+      "customerName": "hvbvbbv",
+      "amount": 4545,
+      "status": "overdue",
+      "date": "2025-11-26",
+      "id": "iI5uXpb"
+    },
+    {
+      "customerName": "eeee",
+      "amount": 45000,
+      "status": "pending",
+      "date": "2025-11-01",
+      "id": "T_nGoF4"
+    },
+    {
+      "customerName": "tthht",
+      "amount": 550000,
+      "status": "overdue",
+      "date": "2025-11-15",
+      "id": "0mDtx4r"
+    }, {
+      "id": "ac04",
+      "customerName": "John cena",
+      "amount": 450000,
+      "status": "paid",
+      "date": "2025-11-01"
+    },
+    {
+      "customerName": "vbb",
+      "amount": 0,
+      "status": "pending",
+      "date": "2025-11-01",
+      "id": "2bdb"
+    },
+    {
+      "customerName": "GTA 6",
+      "amount": 78000,
+      "status": "paid",
+      "date": "2025-11-08",
+      "id": "ecsg_Ej"
+    },
+    {
+      "customerName": "hvbvbbv",
+      "amount": 4545,
+      "status": "overdue",
+      "date": "2025-11-26",
+      "id": "iI5uXpb"
+    },
+    {
+      "customerName": "eeee",
+      "amount": 45000,
+      "status": "pending",
+      "date": "2025-11-01",
+      "id": "T_nGoF4"
+    },
+    {
+      "customerName": "tthht",
+      "amount": 550000,
+      "status": "overdue",
+      "date": "2025-11-15",
+      "id": "0mDtx4r"
+    }, {
+      "id": "ac04",
+      "customerName": "John cena",
+      "amount": 450000,
+      "status": "paid",
+      "date": "2025-11-01"
+    },
+    {
+      "customerName": "vbb",
+      "amount": 0,
+      "status": "pending",
+      "date": "2025-11-01",
+      "id": "2bdb"
+    },
+    {
+      "customerName": "GTA 6",
+      "amount": 78000,
+      "status": "paid",
+      "date": "2025-11-08",
+      "id": "ecsg_Ej"
+    },
+    {
+      "customerName": "hvbvbbv",
+      "amount": 4545,
+      "status": "overdue",
+      "date": "2025-11-26",
+      "id": "iI5uXpb"
+    },
+    {
+      "customerName": "eeee",
+      "amount": 45000,
+      "status": "pending",
+      "date": "2025-11-01",
+      "id": "T_nGoF4"
+    },
+    {
+      "customerName": "tthht",
+      "amount": 550000,
+      "status": "overdue",
+      "date": "2025-11-15",
+      "id": "0mDtx4r"
+    }, {
+      "id": "ac04",
+      "customerName": "John cena",
+      "amount": 450000,
+      "status": "paid",
+      "date": "2025-11-01"
+    },
+    {
+      "customerName": "vbb",
+      "amount": 0,
+      "status": "pending",
+      "date": "2025-11-01",
+      "id": "2bdb"
+    },
+    {
+      "customerName": "GTA 6",
+      "amount": 78000,
+      "status": "paid",
+      "date": "2025-11-08",
+      "id": "ecsg_Ej"
+    },
+    {
+      "customerName": "hvbvbbv",
+      "amount": 4545,
+      "status": "overdue",
+      "date": "2025-11-26",
+      "id": "iI5uXpb"
+    },
+    {
+      "customerName": "eeee",
+      "amount": 45000,
+      "status": "pending",
+      "date": "2025-11-01",
+      "id": "T_nGoF4"
+    },
+    {
+      "customerName": "tthht",
+      "amount": 550000,
+      "status": "overdue",
+      "date": "2025-11-15",
+      "id": "0mDtx4r"
+    }, {
+      "id": "ac04",
+      "customerName": "John cena",
+      "amount": 450000,
+      "status": "paid",
+      "date": "2025-11-01"
+    },
+    {
+      "customerName": "vbb",
+      "amount": 0,
+      "status": "pending",
+      "date": "2025-11-01",
+      "id": "2bdb"
+    },
+    {
+      "customerName": "GTA 6",
+      "amount": 78000,
+      "status": "paid",
+      "date": "2025-11-08",
+      "id": "ecsg_Ej"
+    },
+    {
+      "customerName": "hvbvbbv",
+      "amount": 4545,
+      "status": "overdue",
+      "date": "2025-11-26",
+      "id": "iI5uXpb"
+    },
+    {
+      "customerName": "eeee",
+      "amount": 45000,
+      "status": "pending",
+      "date": "2025-11-01",
+      "id": "T_nGoF4"
+    },
+    {
+      "customerName": "tthht",
+      "amount": 550000,
+      "status": "overdue",
+      "date": "2025-11-15",
+      "id": "0mDtx4r"
     }
   ]
 }
